@@ -4,6 +4,7 @@ services:
   # Backend API Service
   - type: web
     name: pulsekart-api
+    autoDeployTrigger: 'off'
     runtime: node
     nodeVersion: 20
     plan: free
@@ -27,6 +28,7 @@ services:
   # Frontend Web Service
   - type: web
     name: pulsekart-web
+    autoDeployTrigger: 'off'
     runtime: node
     nodeVersion: 20
     plan: free
